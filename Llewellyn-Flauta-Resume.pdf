@@ -1,0 +1,129 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2520 >>
+stream
+BT
+/F1 11 Tf
+50 780 Td
+14 TL
+(Llewellyn Flauta) Tj
+T*
+(DevOps Engineer | Cloud Systems Administrator | SRE) Tj
+T*
+(312-385-9977 | Chicago, Illinois | Lewtech@gmail.com) Tj
+T*
+(linkedin.com/in/flauta | github.com/lewflauta) Tj
+T*
+(US Citizen | Remote, Hybrid, or Onsite \(Greater Chicago Area\)) Tj
+T*
+() Tj
+T*
+(PROFESSIONAL OVERVIEW) Tj
+T*
+(Systems and DevOps Engineer with 10+ years of IT experience.) Tj
+T*
+(Specialized in GitOps-driven infrastructure, Kubernetes platform engineering,) Tj
+T*
+(CI/CD pipelines, and automation using Python, Bash, and Terraform.) Tj
+T*
+(Proven track record of 99.99% uptime and standardized developer workflows.) Tj
+T*
+() Tj
+T*
+(TECHNICAL SKILLS) Tj
+T*
+(Cloud: AWS, Azure, GCP | Infra: Linux \(k3s, Ubuntu\), Windows Server) Tj
+T*
+(Containers: Kubernetes, Docker, Helm) Tj
+T*
+(IaC: Terraform, Ansible, Bicep, CloudFormation, YAML) Tj
+T*
+(CI/CD: GitHub Actions, Azure DevOps Pipelines, ArgoCD, Flux) Tj
+T*
+(Observability: Prometheus, Grafana, Azure Monitor, CloudWatch) Tj
+T*
+(Automation: Python, Bash, PowerShell, Go, T-SQL) Tj
+T*
+() Tj
+T*
+(EXPERIENCE) Tj
+T*
+(Jr. DevOps Engineer, Kubecraft \(Remote\) | Jan 2026 - Present) Tj
+T*
+(- Built 3-node bare-metal k3s cluster with Ansible provisioning.) Tj
+T*
+(- Engineered Docker-sandboxed AI agent hosting for secure execution.) Tj
+T*
+(- Authored Terraform and CI/CD pipelines in GitHub Actions/Azure DevOps.) Tj
+T*
+(- Deployed Prometheus/Grafana observability stack.) Tj
+T*
+() Tj
+T*
+(Data Solutions Engineer, Health Equity \(Remote\) | Mar 2020 - Jun 2025) Tj
+T*
+(- Optimized AWS data pipelines and reduced manual processing with automation.) Tj
+T*
+(- Improved CI/CD integration between data and software engineering teams.) Tj
+T*
+(- Reduced cloud waste by decommissioning underutilized resources.) Tj
+T*
+() Tj
+T*
+(Data Science Consultant, Kohl's | Jan 2020 - Mar 2020) Tj
+T*
+(- Automated extraction pipelines and built ML models for stock optimization.) Tj
+T*
+() Tj
+T*
+(Systems Administrator, Euclid Insurance | Aug 2006 - Apr 2013) Tj
+T*
+(- Managed Linux/Windows servers and maintained 99.9% uptime.) Tj
+T*
+(- Led P2V migrations and automated system maintenance with scripts.) Tj
+T*
+() Tj
+T*
+(PROJECT) Tj
+T*
+(Enterprise-Grade GitOps Kubernetes Homelab) Tj
+T*
+(- Immutable, declarative GitOps platform with Flux, Terraform, and SOPS.) Tj
+T*
+(- Helm-based deployments, CI/CD automation, Prometheus/Grafana monitoring.) Tj
+T*
+() Tj
+T*
+(EDUCATION) Tj
+T*
+(M.S. Computer Science, DePaul University) Tj
+T*
+(B.S. Finance, DePaul University) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2883
+%%EOF
